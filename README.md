@@ -1,30 +1,161 @@
-<h1 align="center">Hi 👋, I'm Suraj Yadav</h1>
-<h3 align="center">A Passionate Data Science Engineer from India.</h3>
+<div align="center">
 
-<img align="right" alt="coding" width="400" src="https://i.pinimg.com/originals/54/e3/7d/54e37d8074ebcde1d96c77d7b2a7f310.gif">
+<!-- Adaptive Editorial Hero Banner -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img alt="Suraj Yadav — Full-Stack Product Engineer &amp; Applied ML" src="./assets/hero-dark.svg" width="100%" />
+</picture>
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=surajsam7986&label=Profile%20views&color=0e75b6&style=flat" alt="surajsam7986" /> </p>
+<br /><br />
 
-- 🌱 I’m currently learning **Data science and machine learning**
-
-- 👨‍💻 All of my projects are available at [https://github.com/SurajSam7986](https://github.com/SurajSam7986)
-
-- 💬 Ask me about **Python, Flask, Data science.**
-
-- 📫 How to reach me **surajlpu7620@gmail.com**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/suraj-yadav-551a45239" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="suraj-yadav-551a45239" height="30" width="40" /></a>
-<a href="https://kaggle.com/surajyadavsuraj7620" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="surajyadavsuraj7620" height="30" width="40" /></a>
-<a href="https://instagram.com/suraj__yadav" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="suraj__yadav" height="30" width="40" /></a>
+<!-- Primary Action Strip -->
+<p>
+  <a href="https://fincalc-weld.vercel.app">
+    <img src="https://img.shields.io/badge/Flagship_Live-FinCalc-059669?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="FinCalc Live App" />
+  </a>
+  <a href="mailto:surajlpu7620@gmail.com">
+    <img src="https://img.shields.io/badge/Email-surajlpu7620%40gmail.com-0284c7?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Suraj Yadav" />
+  </a>
+  <a href="https://linkedin.com/in/suraj-yadav-551a45239">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-4f46e5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://kaggle.com/surajyadavsuraj7620">
+    <img src="https://img.shields.io/badge/Kaggle-Profile-20beff?style=for-the-badge&amp;logo=kaggle&amp;logoColor=white" alt="Kaggle" />
+  </a>
+  <a href="https://instagram.com/suraj__yadav">
+    <img src="https://img.shields.io/badge/Instagram-%40suraj____yadav-334155?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" />
+  </a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pocoo_flask/pocoo_flask-icon.svg" alt="flask" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://pandas.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/2ae2a900d2f041da66e950e4d48052658d850630/icons/pandas/pandas-original.svg" alt="pandas" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://pytorch.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/pytorch/pytorch-icon.svg" alt="pytorch" width="40" height="40"/> </a> <a href="https://scikit-learn.org/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/05/Scikit_learn_logo_small.svg" alt="scikit_learn" width="40" height="40"/> </a> <a href="https://seaborn.pydata.org/" target="_blank" rel="noreferrer"> <img src="https://seaborn.pydata.org/_images/logo-mark-lightbg.svg" alt="seaborn" width="40" height="40"/> </a> <a href="https://www.tensorflow.org" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tensorflow/tensorflow-icon.svg" alt="tensorflow" width="40" height="40"/> </a> </p>
+</div>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=surajsam7986&show_icons=true&locale=en&layout=compact" alt="surajsam7986" /></p>
+---
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=surajsam7986&show_icons=true&locale=en" alt="surajsam7986" /></p>
+### About
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=surajsam7986&" alt="surajsam7986" /></p>
+I'm **Suraj Yadav**, an engineer based in **Pune, India** who builds **full-stack web products, data pipelines, and applied ML systems**. My background started in Python, statistics, NLP, and analytics—and evolved into shipping end-to-end **TypeScript + React + PostgreSQL** applications with tested domain logic and calm, purposeful UI.
+
+I care about software that **shows its math, stays fast, protects user data, and cuts out noise**.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</p>
+
+### Flagship Project — [FinCalc](https://github.com/SurajSam7986/FinCalc)
+
+> **Accurate, ad-free, open-formula personal finance &amp; scenario-planning workbench built for India (FY 2026–27).**
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <sub><strong>Income Tax Comparator (FY 2026–27) · Dark Mode</strong></sub><br /><br />
+      <img src="https://raw.githubusercontent.com/SurajSam7986/FinCalc/main/docs/income-tax-dark.png" alt="FinCalc Income Tax Comparator in Dark Mode" width="100%" />
+    </td>
+    <td width="50%" align="center">
+      <sub><strong>CAGR &amp; XIRR Solver · Light Mode</strong></sub><br /><br />
+      <img src="https://raw.githubusercontent.com/SurajSam7986/FinCalc/main/docs/xirr-light.png" alt="FinCalc CAGR and XIRR Calculator in Light Mode" width="100%" />
+    </td>
+  </tr>
+</table>
+
+| Dimension | What I Built |
+| :--- | :--- |
+| **Domain Engine** | **14 modules / 15 deterministic calculation engines** in strict TypeScript (`shared/finance/`) covering SIP, Step-Up SIP, SWP, EMI, Prepay vs. SIP, Rent vs. Buy, FD, RD, PPF/SSY, EPF, CAGR/XIRR, Retirement, Goals &amp; FY 2026–27 Income Tax |
+| **Verification** | **47/47 passing Vitest unit &amp; Supertest API integration tests** backed by bank-verified formulas and exact edge-case guards |
+| **Architecture** | React 18 · Vite · Tailwind CSS · Recharts · Express · Drizzle ORM · Neon PostgreSQL · zero-config Vercel Serverless (`api/index.js`) |
+| **Security &amp; UX** | `crypto.scrypt` + `timingSafeEqual` auth, `HttpOnly`/`SameSite` sessions, `helmet` CSP, rate limiting, Zod validation, formula-safe CSV exports, shareable URL state &amp; guest `localStorage` cloud sync |
+
+<p align="right">
+  <a href="https://fincalc-weld.vercel.app"><strong>Launch Live App &#8599;</strong></a> &nbsp;·&nbsp; <a href="https://github.com/SurajSam7986/FinCalc"><strong>View Source &#8594;</strong></a>
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</p>
+
+### Selected Work
+
+| Project | Domain | What It Solves | Core Stack |
+| :--- | :--- | :--- | :--- |
+| **[FinCalc](https://github.com/SurajSam7986/FinCalc)** | Full-Stack FinTech | Ad-free Indian financial modeling with post-tax/inflation toggles, cloud scenario sync &amp; formula transparency | `TypeScript` `React 18` `Express` `PostgreSQL` `Vitest` `Vercel` |
+| **[Data Scraper &amp; Sentiment Analyzer](https://github.com/SurajSam7986/Data-scraper-and-Text-sentiment-analyzer)** | NLP &amp; Automation | Reads article URL lists from Excel, extracts clean text, computes sentiment &amp; readability metrics, and exports structured reports | `Python` `BeautifulSoup4` `NLTK` `textstat` `Pandas` `Flask` |
+| **[Boston House Price Predictor](https://github.com/SurajSam7986/Boston_house_price_predictor)** | ML Engineering | End-to-end regression pipeline with serialized model &amp; scaler served via a containerized web API ready for cloud deployment | `Python` `scikit-learn` `Flask` `Gunicorn` `Docker` |
+| **[IPL Auction 2022 Analysis](https://github.com/SurajSam7986/IPL-Auction-Data-Analysis)** | BI &amp; Analytics | Interactive Power BI report dissecting franchise spend, squad balance, and player valuations from the IPL 2022 auction dataset | `Power BI` `Data Modeling` `CSV` |
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+    <img alt="" src="./assets/divider-dark.svg" width="100%" />
+  </picture>
+</p>
+
+### Engineering Evolution
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/journey-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/journey-light.svg" />
+  <img alt="Engineering Evolution Timeline — 2023 Data Foundations to 2026 Full-Stack Systems" src="./assets/journey-dark.svg" width="100%" />
+</picture>
+
+<br /><br />
+
+### Technical Stack
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/stack-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/stack-light.svg" />
+  <img alt="Capability Matrix — Frontend, Backend &amp; Cloud, Data &amp; Applied ML, Quality &amp; Delivery" src="./assets/stack-dark.svg" width="100%" />
+</picture>
+
+<br /><br />
+
+### How I Build
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <strong>01 · Verify the Core Logic</strong><br /><br />
+      <sub>Keep business math, tax rules, and data transforms in pure, testable modules with automated tests instead of burying them inside UI components.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>02 · Secure by Default</strong><br /><br />
+      <sub>Validate inputs strictly, escape exports, hash passwords properly, apply CSP and rate limits, and never leak secrets or payload data into logs.</sub>
+    </td>
+    <td width="33%" valign="top">
+      <strong>03 · Clarity Over Clutter</strong><br /><br />
+      <sub>Ship interfaces that stay readable in both light and dark themes, explain assumptions openly, and remove unnecessary friction from every workflow.</sub>
+    </td>
+  </tr>
+</table>
+
+<details>
+  <summary><strong>📚 Explore Learning Archive &amp; Foundations (70 Notebooks)</strong></summary>
+  <br />
+  <ul>
+    <li><strong><a href="https://github.com/SurajSam7986/DATA-SCIENCE-ASSINGMENTS">DATA-SCIENCE-ASSINGMENTS</a></strong> — 65 assignments &amp; notebooks spanning Python fundamentals, statistics, machine learning algorithms, regularization, optimizers, and TensorFlow.</li>
+    <li><strong><a href="https://github.com/SurajSam7986/Pre-placement-assignments">Pre-placement-assignments</a></strong> — 5 focused problem-solving &amp; coding notebooks.</li>
+  </ul>
+</details>
+
+<br />
+
+<!-- Adaptive Footer -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/footer-light.svg" />
+  <img alt="Let's build something reliable, measurable, and thoughtful — Suraj Yadav, Pune, India" src="./assets/footer-dark.svg" width="100%" />
+</picture>
+
+<div align="center">
+  <sub>Open to full-stack product engineering, applied ML/data roles, and thoughtful open-source collaborations &nbsp;·&nbsp; <a href="mailto:surajlpu7620@gmail.com"><strong>Say hello &#8594;</strong></a></sub>
+</div>

@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-labelledby="title desc">
+  <title id="title">Suraj Yadav — Full-Stack Product Engineer and Applied ML</title>
+  <desc id="desc">Hero profile banner for Suraj Yadav (@SurajSam7986) based in Pune, India.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#f1f5f9"/>
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0284c7"/>
+      <stop offset="52%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="curveGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="50%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#4f46e5"/>
+    </linearGradient>
+    <linearGradient id="areaGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0.0"/>
+    </linearGradient>
+    <radialGradient id="glowSky" cx="0.82" cy="0.18" r="0.52">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowIndigo" cx="0.16" cy="0.85" r="0.48">
+      <stop offset="0%" stop-color="#4f46e5" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowEmerald" cx="0.55" cy="0.05" r="0.35">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1" fill="#e2e8f0" opacity="0.7"/>
+    </pattern>
+    <clipPath id="frame">
+      <rect x="0.5" y="0.5" width="1199" height="339" rx="18"/>
+    </clipPath>
+  </defs>
+  <style>
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.45; transform: scale(0.82); }
+    }
+    @keyframes dashFlow {
+      from { stroke-dashoffset: 380; }
+      to { stroke-dashoffset: 0; }
+    }
+    @keyframes glowNode {
+      0%, 100% { opacity: 0.25; }
+      50% { opacity: 0.85; }
+    }
+    @keyframes subtleLift {
+      0%, 100% { opacity: 0.94; }
+      50% { opacity: 1; }
+    }
+    .pulse { transform-box: fill-box; transform-origin: center; animation: pulse 2.4s ease-in-out infinite; }
+    .flow { stroke-dasharray: 95 285; animation: dashFlow 5.6s linear infinite; }
+    .halo { animation: glowNode 3.2s ease-in-out infinite; }
+    .layer { animation: subtleLift 3.8s ease-in-out infinite; }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <rect width="1200" height="340" fill="url(#dots)"/>
+    <rect width="1200" height="340" fill="url(#glowSky)"/>
+    <rect width="1200" height="340" fill="url(#glowIndigo)"/>
+    <rect width="1200" height="340" fill="url(#glowEmerald)"/>
+    <rect x="0" y="0" width="1200" height="3" fill="url(#accentGrad)"/>
+
+    <!-- Left Editorial Column -->
+    <g>
+      <rect x="58" y="42" width="322" height="28" rx="14" fill="#d1fae5" stroke="#059669" stroke-opacity="0.38" stroke-width="1"/>
+      <circle class="pulse" cx="76" cy="56" r="4" fill="#059669"/>
+      <text x="90" y="60" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="700" fill="#059669" letter-spacing="0.9">PUNE, INDIA  ·  OPEN TO COLLABORATE</text>
+
+      <text x="56" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="58" font-weight="800" fill="#0f172a" letter-spacing="-1.6">Suraj Yadav<tspan fill="url(#accentGrad)">.</tspan></text>
+      <text x="58" y="166" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace" font-size="13" font-weight="600" fill="#64748b" letter-spacing="0.2">@SurajSam7986   /   github.com/SurajSam7986</text>
+
+      <text x="58" y="200" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="600" fill="url(#accentGrad)">Full-Stack Product Engineer  ·  Applied ML &amp; Analytics</text>
+
+      <text x="58" y="229" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#334155">Building calm, deterministic software at the intersection of</text>
+      <text x="58" y="250" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#334155">TypeScript web systems, Python data pipelines, and verified math.</text>
+
+      <rect x="58" y="270" width="120" height="28" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <circle cx="71" cy="284.0" r="3" fill="#059669"/>
+  <text x="81" y="287.8" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#334155">FinCalc Live</text>
+  <rect x="188" y="270" width="142" height="28" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <circle cx="201" cy="284.0" r="3" fill="#0284c7"/>
+  <text x="211" y="287.8" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#334155">15 Math Engines</text>
+  <rect x="340" y="270" width="113" height="28" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <circle cx="353" cy="284.0" r="3" fill="#4f46e5"/>
+  <text x="363" y="287.8" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#334155">47/47 Tests</text>
+  <rect x="463" y="270" width="149" height="28" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <circle cx="476" cy="284.0" r="3" fill="#d97706"/>
+  <text x="486" y="287.8" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace" font-size="11" font-weight="600" fill="#334155">70+ ML Notebooks</text>
+    </g>
+
+    <!-- Right Signature System Card -->
+    <g>
+      <rect x="752" y="32" width="392" height="276" rx="14" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+      <rect x="752" y="32" width="392" height="32" rx="14" fill="#f8fafc"/>
+      <rect x="752" y="50" width="392" height="14" fill="#f8fafc"/>
+      <line x1="752" y1="64" x2="1144" y2="64" stroke="#e2e8f0" stroke-width="1"/>
+      <circle cx="772" cy="48" r="4" fill="#ef4444" opacity="0.85"/>
+      <circle cx="786" cy="48" r="4" fill="#f59e0b" opacity="0.85"/>
+      <circle cx="800" cy="48" r="4" fill="#10b981" opacity="0.85"/>
+      <text x="948" y="52" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace" font-size="10.5" font-weight="600" fill="#64748b" letter-spacing="0.5">stack-architecture.map</text>
+      <text x="1126" y="52" text-anchor="end" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace" font-size="10" fill="#059669">LIVE</text>
+
+      <!-- Trajectory Chart -->
+      <line x1="774" y1="120" x2="1122" y2="120" stroke="#e2e8f0" stroke-width="1" stroke-dasharray="3 4"/>
+      <path d="M 778 117 C 832 114, 868 98, 916 96 C 964 94, 1004 82, 1048 79 C 1078 77, 1102 74, 1118 73 L 1118 122 L 778 122 Z" fill="url(#areaGrad)"/>
+      <path d="M 778 117 C 832 114, 868 98, 916 96 C 964 94, 1004 82, 1048 79 C 1078 77, 1102 74, 1118 73" fill="none" stroke="url(#curveGrad)" stroke-width="2.4" stroke-linecap="round"/>
+      <path class="flow" d="M 778 117 C 832 114, 868 98, 916 96 C 964 94, 1004 82, 1048 79 C 1078 77, 1102 74, 1118 73" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" opacity="0.7"/>
+      <circle cx="778" cy="117" r="3.5" fill="#059669"/>
+      <circle cx="916" cy="96" r="3.5" fill="#0284c7"/>
+      <circle cx="1048" cy="79" r="3.5" fill="#4f46e5"/>
+      <circle class="halo" cx="1118" cy="73" r="8" fill="#4f46e5"/>
+      <circle cx="1118" cy="73" r="3.5" fill="#0f172a"/>
+      <text x="774" y="83" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" fill="#64748b" letter-spacing="0.8">2023 DATA  &#8594;  2026 SYSTEMS</text>
+
+      <!-- Stack Layers -->
+      <g class="layer" style="animation-delay:0.00s"><rect x="774" y="136" width="348" height="36" rx="9" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/><rect x="783" y="144" width="26" height="20" rx="5" fill="#e0f2fe"/><text x="796" y="158" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#0284c7">01</text><text x="820" y="158" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0f172a" letter-spacing="0.4">PRODUCT UI</text><text x="1110" y="158" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">React 18 · TypeScript · Tailwind</text></g><g class="layer" style="animation-delay:0.45s"><rect x="774" y="179" width="348" height="36" rx="9" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/><rect x="783" y="187" width="26" height="20" rx="5" fill="#e0e7ff"/><text x="796" y="201" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#4f46e5">02</text><text x="820" y="201" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0f172a" letter-spacing="0.4">API &amp; CLOUD</text><text x="1110" y="201" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">Node · Express · Postgres · Vercel</text></g><g class="layer" style="animation-delay:0.90s"><rect x="774" y="222" width="348" height="36" rx="9" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/><rect x="783" y="230" width="26" height="20" rx="5" fill="#d1fae5"/><text x="796" y="244" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#059669">03</text><text x="820" y="244" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0f172a" letter-spacing="0.4">DATA &amp; ML</text><text x="1110" y="244" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">Python · scikit-learn · NLTK</text></g><g class="layer" style="animation-delay:1.35s"><rect x="774" y="265" width="348" height="36" rx="9" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1"/><rect x="783" y="273" width="26" height="20" rx="5" fill="#fef3c7"/><text x="796" y="287" text-anchor="middle" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace" font-size="10" font-weight="700" fill="#d97706">04</text><text x="820" y="287" font-family="'SFMono-Regular', ui-monospace, 'Cascadia Code', 'Fira Code', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" fill="#0f172a" letter-spacing="0.4">VERIFICATION</text><text x="1110" y="287" text-anchor="end" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Roboto, Helvetica, Arial, sans-serif" font-size="11" fill="#64748b">Vitest · Supertest · Docker</text></g>
+    </g>
+  </g>
+  <rect x="0.5" y="0.5" width="1199" height="339" rx="18" fill="none" stroke="#cbd5e1" stroke-width="1"/>
+</svg>
